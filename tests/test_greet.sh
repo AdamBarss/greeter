@@ -18,5 +18,6 @@ assert_eq() {
 
 assert_eq "greets a name" "Hello, Ada!" "$(greet "Ada")"
 assert_eq "strips whitespace" "Hello, Grace!" "$(greet "  Grace  ")"
+assert_eq "handles empty name" "Hello, there!" "$(greet "")"
 
 exit $fail
